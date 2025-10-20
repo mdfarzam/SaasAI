@@ -2,19 +2,16 @@ import React from 'react'
 
 const Showcase = () => {
   return (
-    <div className='min-h-screen bg-white text-black py-16 space-y-6'>
-      <h1 className='text-4xl'>See The Difference AI Designs Make</h1>
-      <p className='text-gray-700'>
-        Explore stunning before-and-after transformations that turn empty
-        <br />
-        rooms into inspiring, move-in-ready spaces.
-      </p>
+    <div className='min-h-screen bg-white text-black py-16 px-18 space-y-6'>
+      <h1 className='text-4xl font-medium leading-[120%] tracking-[-0.03em] text-[#0F385A]'>See the Difference AI Designs Make</h1>
 
-      <div className='grid grid-cols-4 gap-6 pb-40'>
+      <p className='font-medium leading-[120%] tracking-[-0.03em] text-[#3d3d3d] '>Explore stunning before-and-afer transformations that turn empty <br/> rooms into inspiring, move-in-ready spaces.</p>
+
+      <div className='grid grid-cols-4 gap-4 pb-40'>
         {Array.from({ length: 8 }).map((_, i) => (
           <div
             key={i}
-            className='rounded-xl bg-neutral-100 h-72 shadow-sm duration-300 border border-neutral-300'
+            className='rounded-xl bg-[#dfdfdf]/50 h-66 border border-1px border-[#dfdfdf]'
           ></div>
         ))}
       </div>

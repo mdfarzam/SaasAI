@@ -69,16 +69,16 @@ function Navbar() {
         {/* Logo */}
         <div className="w-fit h-fit flex items-center gap-2">
           <Image src="/assets/logo.svg" alt="logo" width={30} height={30} />
-          <span className="text-primary-500 text-xl font-medium">Hausen</span>
+          <span className="text-primary-500 text-xl font-medium">Domoro</span>
         </div>
 
         {/* Desktop Links */}
         <div className="hidden md:flex items-center text-sm lg:text-base font-medium gap-4 lg:gap-6 leading-[120%]">
           <NavLink href="/">Home</NavLink>
           <NavLink href="/about">About</NavLink>
+          <NavLink href="/contact" hasDropdown>Work</NavLink>
           <NavLink href="/contact" hasDropdown>Services</NavLink>
-          <NavLink href="/contact" hasDropdown>Doctors</NavLink>
-          <NavLink href="/contact">Appointment</NavLink>
+          {/* <NavLink href="/contact">Services</NavLink> */}
           <NavLink href="/contact">Contact</NavLink>
         </div>
 
