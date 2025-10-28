@@ -65,7 +65,7 @@ function Navbar() {
       }`}
     >
       {/* Main Navbar */}
-      <div className="w-full flex items-center justify-between py-4 md:py-6 px-6 md:px-8">
+      <div className="w-full flex items-center justify-between py-4 md:py-6 px-6 md:px-18">
         {/* Logo */}
         <div className="w-fit h-fit flex items-center gap-2">
           <Image src="/assets/logo.svg" alt="logo" width={30} height={30} />
@@ -85,7 +85,7 @@ function Navbar() {
         {/* Join Button */}
         <div className="hidden md:flex items-center gap-4">
           <span className='text-black'>Login</span>
-          <Button href="/contact" variant="light">Join Community</Button>
+          <Button href="/contact" variant="light">Start for Free</Button>
         </div>
 
         {/* Mobile Menu Icon with transition */}
